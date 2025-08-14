@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ed076157-4ec2-4815-a09e-10d52d9edb41" name="更改" comment="test">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml.versionsBackup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-common/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-common/pom.xml.versionsBackup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-common/src/main/java/common/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-dao/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-dao/pom.xml.versionsBackup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-dao/src/main/java/dao/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-domain/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-domain/pom.xml.versionsBackup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-domain/src/main/java/domain/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-service/pom.xml.versionsBackup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-service/src/main/java/service/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/pom.xml.versionsBackup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/src/main/java/cn/bugstack/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/src/main/java/cn/bugstack/controller/XxxController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/src/main/resources/application-prod.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/src/main/resources/application-test.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/s-pay-mall-web/src/main/resources/application.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHome" value="$PROJECT_DIR$/../../../../../develop/apache-maven-3.9.9" />
+        <option name="userSettingsFile" value="F:\develop\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="31EJ7Qll8CAp37nEakTi49fWdeW" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "jdk.selected.JAVA_MODULE": "corretto-17",
+    "last_opened_file_path": "F:/javaproject/newproject/tset/mvc/s-pay-mall-mvc",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "项目",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "spring.configuration.checksum": "6c96d5bb5164d1c929d6f51b5ac4037c",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\javaproject\newproject\tset\mvc\s-pay-mall-mvc\s-pay-mall-web\src\main\resources" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="F:\javaproject\newproject\tset\mvc\s-pay-mall-mvc\s-pay-mall-web\src\main" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="s-pay-mall-mvc" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="s-pay-mall-mvc" />
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="s-pay-mall-web" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.bugstack.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="ed076157-4ec2-4815-a09e-10d52d9edb41" name="更改" comment="" />
+      <created>1739722654250</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1739722654250</updated>
+      <workItem from="1755083132416" duration="8032000" />
+      <workItem from="1755164826292" duration="276000" />
+      <workItem from="1755171411037" duration="435000" />
+      <workItem from="1755171859354" duration="36000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="test" />
+    <option name="LAST_COMMIT_MESSAGE" value="test" />
+  </component>
+</project>
